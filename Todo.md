@@ -1,0 +1,1 @@
+1. Introduce code coverage tool for JS
